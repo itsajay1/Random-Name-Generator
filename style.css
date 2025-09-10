@@ -1,0 +1,47 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+div,
+button,
+h2 {
+    margin: 10px 0;
+}
+
+input {
+    min-width: 250px;
+}
+
+label {
+    font-weight: bold;
+    font-size: larger;
+    color: brown;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: large;
+    background-color: rgb(42, 122, 165);
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: none;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+#result {
+    font-size: xx-large;
+    font-weight: bold;
+    color: rgb(2, 226, 255);
+}
